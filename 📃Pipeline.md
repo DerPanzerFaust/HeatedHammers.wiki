@@ -285,9 +285,11 @@ The subfolders name needs to be a clear representatie of the feature that contai
 <h2>❕Versions & Programs</h2>
 
 * **Unity:** 2022.3.19f1
+* **IDE:** free of choice
 * **Blender**
 * **Maya**
 * **Substans Painter**
+* **Photoshop**
 
 ***
 
