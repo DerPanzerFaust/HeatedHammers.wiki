@@ -254,7 +254,31 @@ enum ExampleEnum
 
 <h2>🫱🏻‍🫲🏻Naming Conventions</h2>
 
-* ......
+For every asset except some exeptions<, we use a prefix
+Every asset name needs to be in UpperCamelCase.
+Every prefix needs to be as short as possible, when this will result in the same prefix for 2 asset types.
+We will add a extra letter to the prefix, to not contradict other names
+
+* **Texture** = T_
+* **Material** = MA_
+* **Model** = M_
+* **Shader** = S_
+* **Animation** = A_
+* **Prefab** = P_
+* **ScriptableObject** = SO_
+* **Audio** = AU_
+* **Sprite** = SP_
+* **SpriteSheet** = SPS_
+* **Scene** = SC_"Feature/(Name Feature)"
+
+* **Exeptions<**:
+Scripts
+
+Folder naming:
+Always start a folder name with a capital letter, and use UpperCamelCase.
+A main folder needs to have a clear name about the asset type that contains it.
+We use subfolders to divide work per feature, we do this for a organized asset folder.
+The subfolders name needs to be a clear representatie of the feature that contains it.
 
 ***
 
