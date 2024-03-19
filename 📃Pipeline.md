@@ -292,15 +292,14 @@ The subfolders name needs to be a clear representatie of the feature that contai
 ***
 
 <h2>📥Import Settings</h2>
-   <ul>
-      <li>Models: Format, Polycount(small, medium, large sized), Pivot, Scale.</li>
-      <li>Textures: Format, Resolution</li>
-      <li>Animations: Frames</li>
-      <li>Shaders: Purpose, Kind of</li>
-      <li>Audio: Format, Copyright free</li>
-      <li>Sprites: Format, Resolution</li>
-      <li>UI Elements: Format, Resolution</li>
-    </ul>
+
+* **Models:** Format, Polycount(small, medium, large sized), Pivot, Scale.
+* **Textures:** Format, Resolution
+* **Animations:** The animations are compacted in one big animationclip. Animations for individual assets need to be sorted out from that clip(for example: frame 60 > frame 70 is animation Walking)      
+* **Shaders:** Purpose, Kind of
+* **Audio:** Format, Copyright free
+* **Sprites:** Format, Resolution
+* **UI Elements:** Format, Resolution
 
 ***
 
