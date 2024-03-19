@@ -1,24 +1,24 @@
 <h2>✔️Defenition of Done</h2>
 
-* **Developers**
+* **Developers (Everything is checked by the lead or someone appointed by the lead)**
     <ul>
-      <li>Voor de implementatie worden mechanics & features nagekeken door de Lead. Als de Lead niet aanwezig is of zelf gecontroleerd moet worden, wijst hij iemand aan die dat nagaat.</li>
-      <li>Elke mechanic & feature moet vrij zijn van Bugs en onnodige warnings.</li>
-      <li>Er moeten geen lekken in zitten (Unity objecten die niet worden gebruikt destroyen) om performance te verbeteren.</li>
-      <li>Tijdens development gebruik maken van “Debug.Logs” en na implementatie verwijderen.</li>
-      <li>Feature moet in development scene en branch geimplementeerd zijn met alle feature’s waar hij samen mee werkt zonder errors of bugs</li>
-      <li>Code moet voldoen aan de afgesproken code conventie</li>
+      <li>For implementation, mechanics & features are monitored by the Lead. If the Lead is not present or needs to be checked himself, he will appoint someone to check.</li>
+      <li>Every mechanic & feature must be free of bugs and unnecessary warnings.</li>
+      <li>There should be no leaks (destroy Unity objects that are not used) to improve performance.</li>
+      <li>Use “Debug.Logs” during development and remove after implementation.</li>
+      <li>Code must comply with the agreed code convention (To be checked by Lead)</li>
     </ul>
-* **Artists**
+
+* **Artists (Everything is checked by the lead or someone appointed by the lead)** 
     <ul>
-      <li>Moet de huidige stijl volgen.</li>
-      <li>Moet voldoen aan de polygon count eisen.</li>
-      <li>Moet een getextured model zijn.</li>
-      <li>Moet vrij zijn van Ngons en triangle’s</li>
-      <li>Als het object animaties moet hebben dan moeten die af zijn.</li>
-      <li>Er moet een prefab per model zijn.</li>
-      <li>Moet de juiste formaat zijn.(UI)</li>
-      <li>De knoppen hebben een idle en een active versie.(UI)</li>
+      <li>Must follow current style.</li>
+      <li>Must meet polygon count requirements.</li>
+      <li>Must be a textured model.</li>
+      <li>Must be free of Ngons and triangles</li>
+      <li>If the object is to have animations, they must be completed.</li>
+      <li>There must be one prefab per model.</li>
+      <li>Must be the correct format.(UI)</li>
+      <li>The buttons have an idle and an active version.(UI)</li>
     </ul>
 
 ***
@@ -283,9 +283,9 @@ enum ExampleEnum
 
 <h2>👨🏻‍💻Social & Trello</h2>
 
-* Document sharing
-* Communication
-* <a href="https://trello.com/invite/b/pN6tEbCG/ATTI890300962e007b2909ba038b068e63d4C0BD6994/product-backlog" target="_blank">Trello</a>
+* Documents are mainly shared by any available program. Examples are Discord and MicrosoftTeams. Files used for inGame use(models, textures, etc) are shared by Pull Requests in GitHub to directly implement these files into the project. To read more about sharing on GitHub See <a href="https://github.com/DerPanzerFaust/VoorbeeldExamen/wiki/%F0%9F%8C%8AGitFlow" target="_blank">GitFlow</a>
+* For digital communicating we use the fastest program at that time. Examples are Discord, Microsoft Teams, Whatsapp
+* Here you can find our <a href="" target="_blank">Trello-Board</a> to see the progress and future features.  
 
 ***
 
