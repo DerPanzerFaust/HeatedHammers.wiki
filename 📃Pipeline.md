@@ -309,7 +309,7 @@ The subfolders name needs to be a clear representatie of the feature that contai
 
 * Documents are mainly shared by any available program. Examples are Discord and MicrosoftTeams. Files used for inGame use(models, textures, etc) are shared by Pull Requests in GitHub to directly implement these files into the project. To read more about sharing on GitHub See <a href="https://github.com/DerPanzerFaust/VoorbeeldExamen/wiki/%F0%9F%8C%8AGitFlow" target="_blank">GitFlow</a>
 * For digital communicating we use the fastest program at that time. Examples are Discord, Microsoft Teams, Whatsapp
-* Here you can find our <a href="" target="_blank">Trello-Board</a> to see the progress and future features.  
+* Here you can find our <a href="https://trello.com/w/koffievlekprod" target="_blank">Trello-Board</a> to see the progress and future features.  
 
 ***
 
