@@ -1,2 +1,53 @@
 <h2>🔁General Gameloop</h2>
 Our game is a local cooperative game, there are a maximum of 4 players, each with their own gamepad to control their character. When the game starts, a robot comes out of the floor in the middle of the room, which is broken in several limbs and parts. The goal of the 4 players is to repair that robot by, for example, creating new parts at workstations or refilling and cleaning various parts on the robot. They do this under time pressure. Because a timer runs out that keeps track of how long the players have left to play. If this timer hits 0 it is game over. Once they have completely repaired a robot, they get extra time on this general timer so they can continue playing longer. The robot itself also has a timer that counts down. If this timer hits 0 and the robot is still not fully repaired by the players. Then the robot will break and time will be deducted from the overall timer. When a robot is finished or broken, the old robot will disappear into the floor and a new robot will emerge from the floor in its place. This new robot has its own new timer that will count down again.
+
+<h2>🏃🏻‍♂️Movement</h2>
+Als een speler zijn linker joystick beweegd in de richting die hij/zij op wil bewegen, zal er een kracht op het karater van de speler worden toegevoegd in de directie van de joystick. Deze kracht is niet meteen in werking, de kracht komt gelijdelijk dus het karakter zal eerst minder snel bewegen. Als de linker joystick los gelaten word zal de kracht afnemen en het karakter afremmen en tot stilstand laten komen.
+
+<h2>⛽WorkStations</h2>
+When the player enters a certain range to the workstation a interaction button will pop up,
+Telling the player which button to press to interact with the workstation.
+When the player interacts with a workstation, the character will begin interacting with the workstation's special action.
+For some of these stations there will be a quick time event that will pop up above the character's head.
+The type of quick time event will differ between 4 variants based on the functionality of the station.
+For certain types of stations the character will pick up a object that he will carry.
+	FORGE:
+		For using this station, the player will need to put a old scrap part in the machine machine first.
+		When interacting with the forge, the player will get a rythem type quick time event.
+		When the player completes the quick time event, 
+		a fresh new part will apear from the machine that the player will be able to pick up.
+		When the player fails to complete the quick time event,
+		The scrap part dissapear's, the current station will reset and the player has to try again.
+
+<h2>🤖Robots</h2>
+At a random time while playing the robot will "activate", that means that the robot will become dangerous to the players.
+When a player comes too close to the robot. It will do a special action to hinder the player that came to close to the robot.
+To make this dangerous area noticeable there is a designated black and yellow striped area indicated on the floor.
+After a determined time the robot will "deactivate", that means that he wont hinder the players anymore.
+When the robot is deactivated, it will wait to activate randomly again.
+
+* **BOXER:**
+When a player enters the designated area, the boxer robot wil punch the player across the room. When the robot has punched a player. A small cooldowntimer will start to countdown. During this time he cant attack.
+		
+<h2>👥Local Multiplayer</h2>
+To join the local multiplayer, the host player needs to start up a lobby. 
+In this lobby the other players will be able to connect using connected controllers.
+When they connect a character head with a circle of color unique to the player will appear to indicate that they are connected.
+Each player controls their own character with their unique color.
+
+<h2>⌛Quick-Time Events</h2>
+When the quick time events pop up. They will require a certain action or minigame to complete the event.
+When the player fails to complete the given event. The event will give a failed state.
+What happens when the event is failed, is unique to each use.
+
+* **RHYTHM:**
+For this event there is a button displayed to press. Around this button there will be circles moving into the center. The player has to press when the circle matches with the edges of the button sprite. Circles will keep spawning with a fade in until the event is completed. The event is completed when the player has done a given amount of button presses.
+
+* **METER:**
+For this event there is a rectangle with a highlighted area and an arrow. The player needs to keep the arrow in the highlighted area for a given amount of time to complete the event. The player will keep the arrow in area by tapping a designated button, when tapped the arrow will get a force upwards. Meanwhile the arrow wants to go down
+
+* **CIRCLE METER:**
+For this event there is a button with a circle around it with a highlighted area and a arrow. This arrow will move from the top downwards around the circle. When the button is pressed if the arrow is in the highlighted area the arrow will go back up and move down again. When this is done a certain amount of times, the event will be completed. When the player presses the button and the arrow is outside of the highlighted area, the player will fail the event.
+
+* **CHEAT CODE:**
+For this event there will be a array of arrows in directions of up, down, left and right. The player needs to press the d-pad buttons in the direction of the arrows displayed. When the player presses the wrong direction, the player will fail the event. When the player completes the array of arrows, the player completes the event.
