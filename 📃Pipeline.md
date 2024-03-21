@@ -3,7 +3,7 @@
 
 * **General**
     <ul>
-      <il>Must comply with all agreed upon conventions(anchor)</il>
+      <il>Must comply with all agreed upon Conventions.</il>
     </ul>
 
 * **Developers (Everything is checked by the lead or someone appointed by the lead)**
@@ -11,16 +11,16 @@
       <li>Every mechanic & feature must be free of bugs and unnecessary warnings.</li>
       <li>There should be no leaks to improve performance. For example destroy Unity objects that are not used.</li>
       <li>Use “Debug.Logs” during development and remove after implementation.</li>
-      <li>Code must comply with the agreed code convention.(anchor)</li>
-      <il>Must be implemented with all other mechanics or features without any errors or unnecessary warnings</il>
+      <li>Code must comply with the agreed code convention.</li>
+      <il>Must be implemented with all other mechanics or features without any errors or unnecessary warnings.</il>
     </ul>
 
 * **Artists (Everything is checked by the lead or someone appointed by the lead)** 
     <ul>
-      <li>Must follow current style.</li>
+      <li>Must follow current <a href="https://github.com/DerPanzerFaust/RoboTown/wiki/%F0%9F%93%83Pipeline#styleguide" target="_blank">StyleGuide</a>.</li>
       <li>Must meet polygon count requirements.</li>
       <li>Must be a textured model.</li>
-      <li>Must be free of N-gons.</li>
+      <li>Must be free of <a href="https://github.com/DerPanzerFaust/RoboTown/wiki/%F0%9F%93%83Pipeline#import-settings" target="_blank">N-Gons</a></li>
       <li>If the object is to have animations, they must be completed.</li>
       <li>There must be one prefab per model.</li>
       <li>Must be the correct format. as agreed upon in pipeline(UI)</li>
