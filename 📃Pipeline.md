@@ -1,12 +1,18 @@
 <h2>✔️Defenition of Done</h2>
 
+
+* **General**
+    <ul>
+      <il>Must comply with all agreed upon conventions(anchor)</il>
+    </ul>
+
 * **Developers (Everything is checked by the lead or someone appointed by the lead)**
     <ul>
-      <li>For implementation, mechanics & features are monitored by the Lead. If the Lead is not present or needs to be checked himself, he will appoint someone to check.</li>
       <li>Every mechanic & feature must be free of bugs and unnecessary warnings.</li>
-      <li>There should be no leaks (destroy Unity objects that are not used) to improve performance.</li>
+      <li>There should be no leaks to improve performance. For example destroy Unity objects that are not used.</li>
       <li>Use “Debug.Logs” during development and remove after implementation.</li>
-      <li>Code must comply with the agreed code convention (To be checked by Lead)</li>
+      <li>Code must comply with the agreed code convention.(anchor)</li>
+      <il>Must be implemented with all other mechanics or features without any errors or unnecessary warnings</il>
     </ul>
 
 * **Artists (Everything is checked by the lead or someone appointed by the lead)** 
@@ -14,11 +20,11 @@
       <li>Must follow current style.</li>
       <li>Must meet polygon count requirements.</li>
       <li>Must be a textured model.</li>
-      <li>Must be free of Ngons and triangles</li>
+      <li>Must be free of N-gons.</li>
       <li>If the object is to have animations, they must be completed.</li>
       <li>There must be one prefab per model.</li>
-      <li>Must be the correct format.(UI)</li>
-      <li>The buttons have an idle and an active version.(UI)</li>
+      <li>Must be the correct format. as agreed upon in pipeline(UI)</li>
+      <li>The buttons have both an idle and an active version.(UI)</li>
     </ul>
 
 ***
@@ -27,7 +33,7 @@
 
  **General conventions**
 
-Code lines are not allowed to exceed **120 characters** so that code wil always be readable on most screen sizes. 
+Code lines are not allowed to exceed **120 characters** so that code wil always be readable on most screen sizes. All functions are to have 1 blank space between each other.
 
  **Namespaces**
 
@@ -272,7 +278,7 @@ We will add a extra letter to the prefix, to not contradict other names
 * **Scene** = SC_"Feature/(Name Feature)"
 
 * **Exeptions<**:
-Scripts
+Scripts, because for scripts we use UpperCamelCase.
 
 Folder naming:
 Always start a folder name with a capital letter, and use UpperCamelCase.
@@ -295,7 +301,7 @@ The subfolders name needs to be a clear representatie of the feature that contai
 
 <h2>📥Import Settings</h2>
 
-* **Models:** Format, Polycount(small, medium, large sized), Pivot, Scale.
+* **Models:** Format, Polycount(small, medium, large sized), Pivot, Scale, No N-Gons, because N-Gons mess up topology and thereby mess up textures.
 * **Textures:** Format, Resolution
 * **Animations:** The animations are compacted in one big animationclip. Animations for individual assets need to be sorted out from that clip(for example: frame 60 > frame 70 is animation Walking)      
 * **Shaders:** Purpose, Kind of
