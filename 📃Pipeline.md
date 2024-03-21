@@ -294,7 +294,7 @@ The subfolders name needs to be a clear representatie of the feature that contai
 * **IDE:** free of choice
 * **Blender**
 * **Maya**
-* **Substans Painter**
+* **Substance Painter**
 * **Photoshop**
 
 ***
