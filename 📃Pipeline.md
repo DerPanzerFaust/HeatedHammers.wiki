@@ -21,10 +21,12 @@
       <li>Must meet polygon count requirements.</li>
       <li>Must be a textured model.</li>
       <li>Must be free of <a href="https://github.com/DerPanzerFaust/RoboTown/wiki/%F0%9F%93%83Pipeline#import-settings" target="_blank">N-Gons</a></li>
-      <li>If the object is to have animations, they must be completed.</li>
       <li>There must be one prefab per model.</li>
-      <li>Must be the correct format. as agreed upon in pipeline(UI)</li>
-      <li>The buttons have both an idle and an active version.(UI)</li>
+      <li>A model has to have a hitbox in the prefab. And if it has to have a physics simulation, it needs to have a rigidbody</li>
+      <li>The model needs to contain a animation for every action it has to do. If it needs to have animations.</li>
+      <li>Must be the correct format adn resolution. as agreed upon in pipeline(UI)</li>
+      <li>If the buttons have both an idle and an active version.(UI)</li>
+      <li>A animations is done when it has been checked and approved by a lead(Animation)</li>
     </ul>
 
 ***
@@ -301,13 +303,11 @@ The subfolders name needs to be a clear representatie of the feature that contai
 
 <h2>📥Import Settings</h2>
 
-* **Models:** Format, Polycount(small, medium, large sized), Pivot, Scale, No N-Gons, because N-Gons mess up topology and thereby mess up textures.
-* **Textures:** Format, Resolution
-* **Animations:** The animations are compacted in one big animationclip. Animations for individual assets need to be sorted out from that clip(for example: frame 60 > frame 70 is animation Walking)      
-* **Shaders:** Purpose, Kind of
-* **Audio:** Format, Copyright free
-* **Sprites:** Format, Resolution
-* **UI Elements:** Format, Resolution
+* **Models:** format: .fbx, Polycount: robot: 20.000, dwarf: 10.000, environment: 20.000, workstations: 10.000, props: 2.000, pivot center of the model, scale: scale of model is based on scale of blockedout scene and models in unity, No N-Gons: because N-Gons mess up topology and thereby mess up textures.
+* **Textures:** Format: .PNG, Resolution: 2048x2048
+* **Animations:** The animations are compacted in one big animationclip. Animations for individual asset need to be sorted out from that clip(for example: frame 60 > frame 70 is animation Walking)      
+* **Audio:** Format: .wav, Copyright free
+* **Sprites:** Format: .PNG, Resolution: 1080x1080
 
 ***
 
