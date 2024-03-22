@@ -267,7 +267,10 @@ Every asset name needs to be in UpperCamelCase.
 Every prefix needs to be as short as possible, when this will result in the same prefix for 2 asset types.
 We will add a extra letter to the prefix, to not contradict other names
 
-* **Texture** = T_
+* **TextureBaseColor** = TB_
+* **TextureNormalMap** = TN_
+* **TextureMaskMap** = TM_
+* **TextureAmbiantOcclusion** = TA_
 * **Material** = MA_
 * **Model** = M_
 * **Shader** = S_
@@ -277,7 +280,6 @@ We will add a extra letter to the prefix, to not contradict other names
 * **Audio** = AU_
 * **Sprite** = SP_
 * **SpriteSheet** = SPS_
-* **Scene** = SC_"Feature/(Name Feature)"
 
 * **Exeptions<**:
 Scripts, because for scripts we use UpperCamelCase.
