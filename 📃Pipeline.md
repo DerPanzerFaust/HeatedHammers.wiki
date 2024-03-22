@@ -289,7 +289,7 @@ We use subfolders to divide work per feature, we do this for a organized asset f
 The subfolders name needs to be a clear representatie of the feature that contains it.
 
 Scene Naming:
-For every feature/bugfix/model/setup we use a new scene. For the naming of the scene we use the same naming of the branch but in UpperCamelCase.
+For every feature/bugfix/model/setup we use a new scene. For the naming of the scene we use the same naming of the branch but in UpperCamelCase. Because "/" doesnt work in the Unity Scene naming we use "-"
 
 ***
 
