@@ -288,6 +288,9 @@ A main folder needs to have a clear name about the asset type that contains it.
 We use subfolders to divide work per feature, we do this for a organized asset folder.
 The subfolders name needs to be a clear representatie of the feature that contains it.
 
+Scene Naming:
+For every feature/bugfix/model/setup we use a new scene. For the naming of the scene we use the same naming of the branch but in UpperCamelCase.
+
 ***
 
 <h2>❕Versions & Programs</h2>
