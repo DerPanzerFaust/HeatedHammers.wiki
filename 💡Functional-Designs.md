@@ -27,7 +27,11 @@ After a determined time the robot will "deactivate", that means that he wont hin
 When the robot is deactivated, it will wait to activate randomly again.
 
 * **BOXER:**
-When a player enters the designated area, the boxer robot wil punch the player across the room. When the robot has punched a player. A small cooldowntimer will start to countdown. During this time he cant attack.
+When a player enters the designated area, the boxer robot will punch the player across the room. When the robot has punched a player. A small cooldowntimer will start to countdown. During this time he can't attack.
+* **TELEPORTER**
+When a player enters the designated area, the teleporter will switch this players position with a random other players position in the room. A small cooldowntimer will start to countdown. During this time he can't teleport players
+* **SNEEZER**
+When a player enters the designated area, the sneezer will let out a sneeze in the general direction of that player. The sneeze will spill oil all across that general direction. When a player is standing in this general direction he will get knocked back a bit. A small cooldowntimer will start to countdown. During this time he can't teleport players
 		
 <h2>👥Local Multiplayer</h2>
 To join the local multiplayer, the host player needs to start up a lobby. 
