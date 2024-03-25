@@ -36,6 +36,7 @@
  **General conventions**
 
 Code lines are not allowed to exceed **120 characters** so that code wil always be readable on most screen sizes. All functions are to have 1 blank space between each other.
+Unused usings are to be deleted.
 
  **Namespaces**
 
