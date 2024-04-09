@@ -1,7 +1,7 @@
 * **Commits:** When commiting to a feature/bugfix/setup/implement branch, give the commit a short, but clear title on what has been done on that branch like in the example below. The description needs to contain a more detailed explanation of what has been done on that branch. To indicate what has been done with the files on a branch you write down what files have been: Changed, Added, Removed, Fixed. Like in the example down below.
 For a model branch, the title needs to include ModelName+Version_Type_Date like in the example below. The description needs to contain who made it and then a what files have been included.
 
-* **Example Commit feature/bugfix/setup/implement branch:**
+* **Example Commit feature/bugfix/setup/implement/refactor branch:**
     * **Title:** Movement bugfixes.
     * **Description:** Fixed: bug on when player moves with leftStick the player jumps, now just moves to the left. Changed: Movement.CS 
 * **Example Commit model branch:**
@@ -14,7 +14,7 @@ For a model branch, the title needs to include ModelName+Version_Type_Date like 
     * **Title:** PullRequest feature/movement
     * **Description:** Merging feature/movement into develop.
 
-* **Branches:** For creating branches you need to use a prefix for the branch name. In the naming of branches we use no capital letters. For every bugfix/feature/model/setup/implement you need to create a new branch. Never commit directlty into develop/master/main. If you want to change something create a Pull Request. At the end of every sprint we merge develop into master. When bugs occur when testing features on develop, a new bugfix branch has to created to fix said bugs.
+* **Branches:** For creating branches you need to use a prefix for the branch name. In the naming of branches we use no capital letters. For every bugfix/feature/model/setup/implement/refactor you need to create a new branch. Never commit directlty into develop/master/main. If you want to change something create a Pull Request. At the end of every sprint we merge develop into master. When bugs occur when testing features on develop, a new bugfix branch has to created to fix said bugs.
 
 * **Special Branches:**
     * **Develop** The branch we merge our changes into and test features with other features.
@@ -28,6 +28,7 @@ For a model branch, the title needs to include ModelName+Version_Type_Date like 
       <li>bugfix/(what you are fixing)</li>
       <li>setup/(what you are setting up)</li>
       <li>implement/(what you are implementing)</li>
+      <li>refactor/(what you are refactoring)</li>
     </ul>  
 
 * **What Lead Developer/Artist check for:**   
