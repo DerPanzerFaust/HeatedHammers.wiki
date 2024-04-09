@@ -329,6 +329,6 @@ For every feature/bugfix/model/setup we use a new scene. For the naming of the s
 
 <h2>🧑🏻‍🎨StyleGuide</h2>
 
-![Styleguide](https://github.com/KevinAssink/ProefProeveGroep3/assets/70954091/b57a26e6-1a8e-49bd-a62a-dbd1481f3ad5)
+![StyleGuide](https://github.com/DerPanzerFaust/RoboTown/assets/70954091/2e6b5815-3ab4-457f-a639-44f52dcf36f8)
 
 ***
