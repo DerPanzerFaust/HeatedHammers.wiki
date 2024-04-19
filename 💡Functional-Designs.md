@@ -8,15 +8,15 @@ When a player moves their left stick in the direction they want to move, a force
 When the player enters a certain range to the workstation a interaction button will pop up,
 Telling the player which button to press to interact with the workstation.
 When the player interacts with a workstation, the character will begin interacting with the workstation's special action.
-For some of these stations, you first need to put a part into the station before you can act on its special action. After putting a part in the station the player will be given a quicktime event to perform. If the player completes this quicktime event a new completed part will be awarded. If the player fails to complete the event, the part will be destroyed and the player will need to restart the process.
+For some of these stations, you first need to put a part into the station before you can act on its special action. After putting a part in the station the player will be given a quick-time event to perform. If the player completes this quick-time event a new completed part will be awarded. If the player fails to complete the event, the part will be destroyed and the player will need to restart the process.
 For certain types of stations the character will pick up a object that he will carry. To interact with the robot
 	FORGE:
 		For using this station, the player will need to put a old scrap part in the machine machine first.
-		When interacting with the forge, the player will get a rythem type quick time event.
-		When the player completes the quick time event, 
-		a fresh new part will apear from the machine that the player will be able to pick up.
-		When the player fails to complete the quick time event,
-		The scrap part dissapear's, the current station will reset and the player has to try again.
+		When interacting with the forge, the player will get a rhythm type quick-time event.
+		When the player completes the quick-time event, 
+		a fresh new part will appear from the machine that the player will be able to pick up.
+		When the player fails to complete the quick-time event,
+		The scrap part disappear, the current station will reset and the player has to try again.
 
 <h2>🤖Robots</h2>
 At a random time while playing the robot will "activate", that means that the robot will become dangerous to the players.
@@ -26,7 +26,7 @@ After a determined time the robot will "deactivate", that means that he wont hin
 When the robot is deactivated, it will wait to activate randomly again.
 
 * **BOXER:**
-When a player enters the designated area, the boxer robot will punch the player across the room. When the robot has punched a player. A small cooldowntimer will start to countdown. During this time he can't attack.
+When a player enters the designated area, the boxer robot will punch the player across the room. When the robot has punched a player. A small cooldown timer will start to countdown. During this time he can't attack.
 * **TELEPORTER**
 When a player enters the designated area, the teleporter will switch this players position with a random other players position in the room. A small cooldowntimer will start to countdown. During this time he can't teleport players
 * **SNEEZER**
@@ -39,7 +39,7 @@ When they connect a character head with a circle of color unique to the player w
 Each player controls their own character with their unique color.
 
 <h2>⌛Quick-Time Events</h2>
-When the quick time events pop up. They will require a certain action or minigame to complete the event.
+When the quick-time events pop up. They will require a certain action or mini-game to complete the event.
 When the player fails to complete the given event. The event will give a failed state.
 What happens when the event is failed, is unique to each use.
 
