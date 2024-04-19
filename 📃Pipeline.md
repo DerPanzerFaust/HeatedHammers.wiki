@@ -274,6 +274,7 @@ We will add a extra letter to the prefix, to not contradict other names
 * **TextureMaskMap** = TM_
 * **TextureAmbiantOcclusion** = TA_
 * **Material** = MA_
+* **PhysicsMaterial** = PM_
 * **Model** = M_
 * **Shader** = S_
 * **Animation** = A_
