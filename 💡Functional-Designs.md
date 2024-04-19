@@ -9,7 +9,7 @@ When the player enters a certain range to the workstation a interaction button w
 Telling the player which button to press to interact with the workstation.
 When the player interacts with a workstation, the character will begin interacting with the workstation's special action.
 For some of these stations, you first need to put a part into the station before you can act on its special action. After putting a part in the station the player will be given a quick-time event to perform. If the player completes this quick-time event a new completed part will be awarded. If the player fails to complete the event, the part will be destroyed and the player will need to restart the process.
-For certain types of stations the character will pick up a object that he will carry. To interact with the robot
+For certain types of stations the character will pick up a object that he will carry. Which he will use to interact with the robot.
 
 * **FORGE**:
 	For using this station, the player will need to put a old scrap part in the machine machine first.
