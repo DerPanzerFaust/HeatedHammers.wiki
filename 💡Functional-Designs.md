@@ -25,6 +25,7 @@ When a player comes too close to the robot. It will do a special action to hinde
 To make this dangerous area noticeable there is a designated black and yellow striped area indicated on the floor.
 After a determined time the robot will "deactivate", that means that he wont hinder the players anymore.
 When the robot is deactivated, it will wait to activate randomly again.
+The robot will be broken at the start on a few random parts. Over time the robot will keep breaking more parts. If the robot is completely broken it will deduct time from the game time and disappear out of the room, a other robot will appear and the cycle will continue
 
 * **BOXER:**
 When a player enters the designated area, the boxer robot will punch the player across the room. When the robot has punched a player. A small cooldown timer will start to countdown. During this time he can't attack.
