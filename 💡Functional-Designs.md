@@ -25,7 +25,7 @@ When a player comes too close to the robot. It will do a special action to hinde
 To make this dangerous area noticeable there is a designated black and yellow striped area indicated on the floor.
 After a determined time the robot will "deactivate", that means that he wont hinder the players anymore.
 When the robot is deactivated, it will wait to activate randomly again.
-The robot will be broken at the start on a few random parts. Over time the robot will keep breaking more parts. If the robot is completely broken it will deduct time from the game time and disappear out of the room, a other robot will appear and the cycle will continue
+The robot will be broken at the start on a few random parts. Over time the robot will keep breaking more parts. If the robot is completely broken it will deduct time from the game time and disappear out of the workshop, a other robot will appear and the cycle will continue.
 
 * **BOXER:**
 When a player enters the designated area, the boxer robot will punch the player across the room. When the robot has punched a player. A small cooldown timer will start to countdown. During this time he can't attack.
@@ -56,3 +56,7 @@ For this event there is a button with a circle around it with a highlighted area
 
 * **CHEAT CODE:**
 For this event there will be a array of arrows in directions of up, down, left and right. The player needs to press the d-pad buttons in the direction of the arrows displayed. When the player presses the wrong direction, the player will fail the event. When the player completes the array of arrows, the player completes the event.
+
+<h2>🦾Parts</h2>
+Parts are the objects of the robot that need to be repaired. When the robot enters the workshop he will give a player a random broken part, when the player requests it by pressing the interact button near the robot. On picking up a scrap part the player will be unable to drop it, and a timer will start. The player will need to place the scrap part in a station quickly. Because when this timer runs out, the part will explode and be unrepairable. This part will then need to be thrown into a recycle bin. And you will be able to get a new scrap part from the robot.
+There are 3 kinds of parts: Scrap, Completed and Destroyed. The scrap parts are parts to be repaired and can only be placed in stations. Completed parts are given to the player when successfully repairing a scrap part and can only be placed in the robot. Destroyed parts are unrepairable and can only be placed in a recycling bin. 
