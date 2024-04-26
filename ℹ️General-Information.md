@@ -24,5 +24,5 @@
     * <a href="https://docs.google.com/document/d/1uivSxgRzrYLs851aRdoBHM4d4_XpO6H-AoGLBxaTWMA/edit?usp=sharing" target="_blank">Daily SCRUM</a>
     * <a href="https://docs.google.com/document/d/1aSQoimFuERxqIqDhwaibu5A3DEEsKSe4Hhfp3s-AtOs/edit?usp=sharing" target="_blank">Sprint Planning</a>
     * <a href="https://docs.google.com/document/d/1H3dfRYvGuLegSUswyEEc1nvLtK7Q_d0MQdAhwixPTWs/edit?usp=sharing" target="_blank">Sprint Reviews</a>
-    * <a href="https://docs.google.com/document/d/1N48PGzytkMmJhDrmf-2ZSebMZWqZ1HOCXCMR7VqLG_4/edit?usp=sharing" target="_blank">Sprint 
+    * <a href="https://docs.google.com/document/d/1N48PGzytkMmJhDrmf-2ZSebMZWqZ1HOCXCMR7VqLG_4/edit?usp=sharing" target="_blank">Sprint Retrospective</a>
     * <a href="https://docs.google.com/document/d/1W_hJtmN4ib_zVrasgKUB8IHfVhQFFJZTdXtq2I9B258/edit?usp=sharing" target="_blank">Sprint Refinement</a>
