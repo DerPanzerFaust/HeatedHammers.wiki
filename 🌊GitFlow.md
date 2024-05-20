@@ -14,7 +14,7 @@ For a model branch, the title needs to include ModelName+Version_Type_Date like 
     * **Title:** PullRequest feature/movement
     * **Description:** Merging feature/movement into develop.
 
-* **Branches:** For creating branches you need to use a prefix for the branch name. In the naming of branches we use no capital letters. For every bugfix/feature/model/setup/implement/refactor you need to create a new branch. Never commit directlty into develop/master/main. If you want to change something create a Pull Request. At the end of every sprint we merge develop into master. When bugs occur when testing features on develop, a new bugfix branch has to created to fix said bugs.
+* **Branches:** For creating branches you need to use a prefix for the branch name. In the naming of branches we use no capital letters. For every bugfix/feature/model/setup/implement/refactor you need to create a new branch. Never commit directlty into develop/master/main, Except for changes to the ReadMe. mostly regarding main branch. If you want to change something create a Pull Request. At the end of every sprint we merge develop into master. When bugs occur when testing features on develop, a new bugfix branch has to created to fix said bugs.
 
 * **Special Branches:**
     * **Develop** The branch we merge our changes into and test features with other features.
