@@ -31,7 +31,7 @@
 
 ***
 
-<h2>🫱🏻‍🫲🏻Code Conventions</h2>
+<h2>👌Code Conventions</h2>
 
  **General conventions**
 
@@ -262,7 +262,7 @@ enum ExampleEnum
 
 ***
 
-<h2>🫱🏻‍🫲🏻Naming Conventions</h2>
+<h2>👌Naming Conventions</h2>
 
 For every asset except some exeptions<, we use a prefix
 Every asset name needs to be in UpperCamelCase.
@@ -328,7 +328,7 @@ For every feature/bugfix/model/setup we use a new scene. For the naming of the s
 
 ***
 
-<h2>🧑🏻‍🎨StyleGuide</h2>
+<h2>🎨StyleGuide</h2>
 
 ![StyleGuide](https://github.com/DerPanzerFaust/RoboTown/assets/70954091/2e6b5815-3ab4-457f-a639-44f52dcf36f8)
 
