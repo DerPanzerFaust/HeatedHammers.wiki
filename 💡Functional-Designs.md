@@ -60,3 +60,6 @@ For this event there will be a array of arrows in directions of up, down, left a
 <h2>🦾Parts</h2>
 Parts are the objects of the robot that need to be repaired. When the robot enters the workshop he will give a player a random broken part, when the player requests it by pressing the interact button near the robot. On picking up a scrap part the player will be unable to drop it, and a timer will start. The player will need to place the scrap part in a station quickly. Because when this timer runs out, the part will explode and be unrepairable. This part will then need to be thrown into a recycle bin. And you will be able to get a new scrap part from the robot.
 There are 3 kinds of parts: Scrap, Completed and Destroyed. The scrap parts are parts to be repaired and can only be placed in stations. Completed parts are given to the player when successfully repairing a scrap part and can only be placed in the robot. Destroyed parts are unrepairable and can only be placed in a recycling bin. 
+
+<h2>⛰Level</h2>
+The level is a rectangle room with the robot in the middle and a divider running vertically in the middle. This divider in the middle forces the team to work together. (reden waarom). 
