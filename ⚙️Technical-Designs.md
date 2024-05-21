@@ -1,5 +1,3 @@
-## Technical Designs
-
 <h2>Movement</h2>
 
 <h2>statemachine</h2>
