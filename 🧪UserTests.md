@@ -7,12 +7,12 @@
 
 ***
 
-<h2>Test Sprint 2 (Date)</h2>
+<h2>Test Sprint 2 (25/04/2024)</h2>
 
-* **Observations:**
-* <a href="" target="_blank">Video</a>
-* **Conclusion:**
-* **Changes:**
+* <a href="https://youtu.be/HQQI7Er43O4" target="_blank">UserTest-2 Video</a>
+
+* **Observations:** 
+* **Conclusion:** 
 
 
 ***
