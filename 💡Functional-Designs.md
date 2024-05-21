@@ -5,19 +5,17 @@ Our game is a local cooperative game, there are a maximum of 4 players, each wit
 When a player moves their left stick in the direction they want to move, a force will be added to the player's character in the direction of the joystick. This force does not take effect immediately, the force comes gradually so the character will move less quickly at first. When the left stick is released, the force will decrease and the character will slow down and come to a stop.
 
 <h2>⛽WorkStations</h2>
-When the player enters a certain range to the workstation a interaction button will pop up,
+When the player enters a certain range to the workstation and is holding a part. a interaction button will pop up,
 Telling the player which button to press to interact with the workstation.
-When the player interacts with a workstation, the character will begin interacting with the workstation's special action.
-For some of these stations, you first need to put a part into the station before you can act on its special action. After putting a part in the station the player will be given a quick-time event to perform. If the player completes this quick-time event a new completed part will be awarded. If the player fails to complete the event, the part will be destroyed and the player will need to restart the process.
-For certain types of stations the character will pick up a object that he will carry. Which he will use to interact with the robot.
+When the player interacts with a workstation, the player will be given a quick-time event to perform. 
+If the player completes this quick-time event and it is not the last station in the part repair route it will check of that station and be ready for the next station. 
+If it is the last station in the route a completed part will be awarded. If the player fails to complete the event, the part will be destroyed and the player will need to restart the process.
 
-* **FORGE**:
-	For using this station, the player will need to put a old scrap part in the machine machine first.
-	When interacting with the forge, the player will get a rhythm type quick-time event.
-	When the player completes the quick-time event, 
-	a fresh new part will appear from the machine that the player will be able to pick up.
-	When the player fails to complete the quick-time event,
-	The scrap part disappear, the current station will reset and the player has to try again.
+There are 4 types of stations:
+* **Forge**
+* **Hydrolic Press**
+* **Drill**
+* **Painting station**
 
 <h2>🤖Robots</h2>
 At a random time while playing the robot will "activate", that means that the robot will become dangerous to the players.
