@@ -15,3 +15,4 @@ To realise a local multiplayer lobby we first need to check if a controller conn
 <h2>quicktime event</h2>
 
 <h2>throwing</h2>
+To make the throwing mechanic reality we are gonna make use of the unity input system and scripts. We decided to do this so that we can easily bind an input to the throwing, this way the player can easily use it. The reason we create this mechanic is this way we can easily stimulate the players to work in a team without forcing it too hard on the players.
