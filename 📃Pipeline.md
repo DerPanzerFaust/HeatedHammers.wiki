@@ -283,6 +283,7 @@ We will add a extra letter to the prefix, to not contradict other names
 * **Audio** = AU_
 * **Sprite** = SP_
 * **SpriteSheet** = SPS_
+* **VolumeProfile** = VP_
 
 * **Exeptions<**:
 Scripts, because for scripts we use UpperCamelCase.
