@@ -8,6 +8,7 @@ To properly and cleanly keep track of where the game is and which systems should
 To keep track of what every player is doing they each have a playerstatemachine. To realise this, we will be using enum's and in specific action be checking which enum is active in the playerstatemachine. We do this because these player state specific actions can easily be handled in the player scripts.
 
 <h2>robot</h2>
+To realise this feature we need to make a StructClass with name, objects and broken state. Class that handles broken parts when the Robot enters the workshop and handles whole part that can be broken. Class that handles breaking new whole parts on a timer. When this feature is completed the Robot is able to spawn into the game with broken parts already attached to him and the players are from the start able to grab these parts and begin to repair them. Players are now also able to bring repaired parts to the Robot and the logic will automatically add these repaired parts to the “WholePartList”. 
 
 <h2>local multiplayer</h2>
 To realise a local multiplayer lobby we first need to check if a controller connected, we will save the controller when it is connected and give it the option to join the lobby. We will be doing this by using unity's new input system, this instantly gives an event when a controller is connected, then we can connect the logic. To keep track of the player's in the logic we will be using a struct with the necessary data for the player. We use this because its a easy way to store a lot of data that doesn't need to be changed.
