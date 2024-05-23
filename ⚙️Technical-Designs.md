@@ -24,7 +24,9 @@ To realise a local multiplayer lobby we first need to check if a controller conn
 ***
 
 <h2>🛝QuickTime Event</h2>
-The Quicktime event works as follows: There are to images(sprites). One sprite(01) indicates when the player needs to press the button and the other sprite(02) gets smaller until reaching size 0,0. When the players sees that the sprite(02) reaches the same size as sprite(01), the player presses the button and sprite(02) resets to it's original size and does the whole thing again. This happens 3 times, then the player has completed the QuickTimeEvent
+The Quicktime event works as follows: There are to images(sprites). One sprite(01) indicates when the player needs to press the button and the other sprite(02) gets smaller until reaching size 0,0. When the players sees that the sprite(02) reaches the same size as sprite(01), the player presses the 
+button and sprite(02) resets to it's original size and does the whole thing again. This happens 3 times, then the player has completed the QuickTimeEvent.
+
 ***
 
 <h2>🦾Throwing</h2>
