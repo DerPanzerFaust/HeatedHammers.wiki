@@ -42,7 +42,7 @@
     <ul>
       <li>The Robot enters the scene with some parts already broken. Overtime more parts break if the players aren't fast enough. The broken parts can be 
           picked-up by the players and repaired. When the players repair a part they can give it back to the Robot and that's how the players repair.</li>
-      <li>Visual Sheet</li>
+      <li>[[https://github.com/DerPanzerFaust/HeatedHammers/blob/main/Images/OlliContributionImages/Visual_Sheet_robot_spawner.png|alt=RepairRobot]]</li>
     </ul>
 
 ### 👨‍🚒Kevin
