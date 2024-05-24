@@ -2,27 +2,27 @@
 ### 🤠Thom
 * **Player Movement:** 
     <ul>
-      <li>uitleg</li>
+      <li>This feature allows the player to move around the level and get where he or she wants to be.</li>
       <li>Visual Sheet</li>
     </ul>
-* **Local Multiplayer:** 
+* **Local Multiplayer/lobby system:** 
     <ul>
-      <li>uitleg</li>
+      <li>This allows the players to join the lobby and each control a different playermodel.</li>
       <li>Visual Sheet</li>
     </ul>
 * **StateMachine:** 
     <ul>
-      <li>uitleg</li>
+      <li>The statemachine allows us to keep track of where in the game loop the game is, and use systems accordingly.</li>
       <li>Visual Sheet</li>
     </ul>
 * **Player StateMachine:** 
     <ul>
-      <li>uitleg</li>
+      <li>The player statemachine keeps track of the actions of the player and allows us to only do certain functions when in certain states.</li>
       <li>Visual Sheet</li>
     </ul>
 * **Pickup System:** 
     <ul>
-      <li>uitleg</li>
+      <li>This allows the players to pick up the object they need to haul around and place it in stations.</li>
       <li>Visual Sheet</li>
     </ul>
 
