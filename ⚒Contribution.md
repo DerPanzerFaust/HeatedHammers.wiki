@@ -1,17 +1,17 @@
 # Feature Contribution
-### Thom
+### 🤠Thom
 * PlayerMovement
 * LocalMulitplayer
 * StateMachine
 * PlayerStateMachine
 * PickUp system
 
-### Olli
+### 😎Olli
 * QuickTime Event
 * Menus
 * Repairation of robot
 
-### Kevin
+### 👨‍🚒Kevin
 * Interaction system
 * Game Timer
 * Throwing
