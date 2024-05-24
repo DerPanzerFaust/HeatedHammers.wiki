@@ -36,7 +36,7 @@
 * **Menus:** 
     <ul>
       <li>The menus allow 4 players to join the game locally and give the players the option to try again when the game is over.</li>
-      <li>Visual Sheet</li>
+      <li>[[https://github.com/DerPanzerFaust/HeatedHammers/blob/main/Images/OlliContributionImages/OlliMenuSheet.png|alt=Visual Sheet]]</li>
     </ul>
 * **Repair Robot:** 
     <ul>
