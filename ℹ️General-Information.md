@@ -26,3 +26,9 @@
     * <a href="https://docs.google.com/document/d/1H3dfRYvGuLegSUswyEEc1nvLtK7Q_d0MQdAhwixPTWs/edit?usp=sharing" target="_blank">Sprint Reviews</a> | Sprint Feedback
     * <a href="https://docs.google.com/document/d/1N48PGzytkMmJhDrmf-2ZSebMZWqZ1HOCXCMR7VqLG_4/edit?usp=sharing" target="_blank">Sprint Retrospective</a> | Team Feedback
     * <a href="https://docs.google.com/document/d/1W_hJtmN4ib_zVrasgKUB8IHfVhQFFJZTdXtq2I9B258/edit?usp=sharing" target="_blank">Sprint Refinement</a> | Upcoming Changes
+
+* Presentations
+    * <a href="https://docs.google.com/presentation/d/1tVwCnnmguZOgTBuxeZRuxPMo9F0e04c6AOgYhQebAic/edit?usp=sharing" target="_blank">Sprint 1</a>
+    * <a href="https://docs.google.com/presentation/d/1OLTdeFYkISIFU1QMVYqscT2kPTXEUKe9Oi9qW6w9ryY/edit?usp=sharing" target="_blank">Sprint 2</a>
+    * <a href="https://docs.google.com/presentation/d/1MF2lJMPNaJDeK7PXwMENUQLlMg9RgKuL_ljm52BHBqI/edit?usp=sharing" target="_blank">Sprint 3</a>
+    * <a href="https://docs.google.com/presentation/d/1gn4yV_zz6O0KQy5uMKAWs6EEYgemL53Tqo8N1gHn-7k/edit?usp=sharing" target="_blank">Concept Pitch</a>
