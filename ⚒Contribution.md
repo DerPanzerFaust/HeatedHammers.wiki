@@ -3,27 +3,27 @@
 * **Player Movement:** 
     <ul>
       <li>This feature allows the player to move around the level and get where he or she wants to be.</li>
-      <li>![Movement](https://github.com/DerPanzerFaust/HeatedHammers/raw/main/Images/ThomContributionImages/Movement.png)</li>
+      <li>[[https://github.com/DerPanzerFaust/HeatedHammers/raw/main/Images/ThomContributionImages/Movement.png|alt=Movement]]</li>
     </ul>
 * **Local Multiplayer/lobby system:** 
     <ul>
       <li>This allows the players to join the lobby and each control a different playermodel.</li>
-      <li>![Local](https://github.com/DerPanzerFaust/HeatedHammers/raw/main/Images/ThomContributionImages/local.png)</li>
+      <li>[[https://github.com/DerPanzerFaust/HeatedHammers/raw/main/Images/ThomContributionImages/local.png|alt=Local]]</li>
     </ul>
 * **StateMachine:** 
     <ul>
       <li>The statemachine allows us to keep track of where in the game loop the game is, and use systems accordingly.</li>
-      <li>![StateMacine](https://github.com/DerPanzerFaust/HeatedHammers/raw/main/Images/ThomContributionImages/Movement.png)</li>
+      <li>[[https://github.com/DerPanzerFaust/HeatedHammers/blob/main/Images/ThomContributionImages/statemachineUML.png|alt=StateMacine]]</li>
     </ul>
 * **Player StateMachine:** 
     <ul>
       <li>The player statemachine keeps track of the actions of the player and allows us to only do certain functions when in certain states.</li>
-      <li>![PlayerState](https://github.com/DerPanzerFaust/HeatedHammers/raw/main/Images/ThomContributionImages/PLayerStateMachine.png)</li>
+      <li>[[https://github.com/DerPanzerFaust/HeatedHammers/raw/main/Images/ThomContributionImages/PLayerStateMachine.png|alt=PlayerState]]</li>
     </ul>
 * **Pickup System:** 
     <ul>
       <li>This allows the players to pick up the object they need to haul around and place it in stations.</li>
-      <li>![PickUp](https://github.com/DerPanzerFaust/HeatedHammers/raw/main/Images/ThomContributionImages/PickUp.png)</li>
+      <li>[[https://github.com/DerPanzerFaust/HeatedHammers/raw/main/Images/ThomContributionImages/PickUp.png|alt=PickUp]]</li>
     </ul>
 
 ### 😎Olli
