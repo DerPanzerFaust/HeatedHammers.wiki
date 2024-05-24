@@ -48,18 +48,19 @@
 ### 👨‍🚒Kevin
 * **Interaction System:** 
     <ul>
-      <li>uitleg</li>
-      <li>Visual Sheet</li>
+      <li>This feature allows the player to interact with the envirmont around them</li>
+      <li>![Interaction](https://github.com/DerPanzerFaust/HeatedHammers/blob/main/Images/KevinContributionImages/Interaction%20flowchart.png)</li>
     </ul>
 * **Game-Timer:** 
     <ul>
-      <li>uitleg</li>
-      <li>Visual Sheet</li>
+      <li>This feature is made so that we have a gameloop in the game and allowing replayability in the game</li>
+      <li>![GameTimer](https://github.com/DerPanzerFaust/HeatedHammers/blob/main/Images/KevinContributionImages/GameTimer%20Visual%20Sheet.png)</li>
     </ul>
 * **Throwing:** 
-    <ul>
-      <li>uitleg</li>
-      <li>Visual Sheet</li>
+ <ul>
+      <li>This feature was created to enforce the team work aspect of our game</li>
+      <li>![Throwing](https://github.com/DerPanzerFaust/HeatedHammers/blob/main/Images/KevinContributionImages/flowchart%20throw.png)</li>
     </ul>
+
 
 
