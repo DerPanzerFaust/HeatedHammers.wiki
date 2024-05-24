@@ -23,5 +23,6 @@
 
 * <a href="" target="_blank">UserTest-2 Video</a>
 
-* **Observations:** 
-* **Conclusion:**  
+* **Observations: After observing the video, most of the previous points have been taken out, it seems to be fun to play and the players work together, but it is still unclear what the objective of the game is. There is no tutorial or hints to help the players and the players don't know where to put the parts and when. Also where the part is in the process is unclear** 
+
+* **Conclusion: We need to work on the readability of the game and on giving clear instructions to the players. In example: give them a short but useful tutorial on to use the base buttons and controls.**
