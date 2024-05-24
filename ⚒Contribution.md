@@ -31,7 +31,8 @@
     <ul>
       <li>The QuickTime-Event allows the player to the repair a part in the workstation by completing a rythm type mini-game. The player needs to line-up 
           both Hammer-Icons to complete 1 tick of the Quick-Time Event.</li>
-      <li>Visual Sheet</li>
+      <li>[[https://github.com/DerPanzerFaust/HeatedHammers/blob/main/Images/OlliContributionImages/Onepage_Team3.jpg|alt=QTE]]</li>
+      <li>[[https://github.com/DerPanzerFaust/HeatedHammers/blob/main/Images/OlliContributionImages/ezgif.com-gif-to-mp4-converter.gif|alt=QTEGif]]</li>
     </ul>
 * **Menus:** 
     <ul>
