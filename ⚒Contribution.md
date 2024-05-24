@@ -3,7 +3,7 @@
 * **Player Movement:** 
     <ul>
       <li>This feature allows the player to move around the level and get where he or she wants to be.</li>
-      <li>![Movement](https://github.com/DerPanzerFaust/HeatedHammers/blob/main/Images/ThomContributionImages/Movement.png)</li>
+      <li>![Movement](Images/ThomContributionImages/Movement.png)</li>
     </ul>
 * **Local Multiplayer/lobby system:** 
     <ul>
