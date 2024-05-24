@@ -49,17 +49,17 @@
 * **Interaction System:** 
     <ul>
       <li>This feature allows the player to interact with the envirmont around them</li>
-      <li>![Interaction](https://github.com/DerPanzerFaust/HeatedHammers/blob/main/Images/KevinContributionImages/Interaction%20flowchart.png)</li>
+      <li>[[https://github.com/DerPanzerFaust/HeatedHammers/raw/main/Images/KevinContributionImages/Interaction%20flowchart.png|alt=Interaction]]</li>
     </ul>
 * **Game-Timer:** 
     <ul>
       <li>This feature is made so that we have a gameloop in the game and allowing replayability in the game</li>
-      <li>![GameTimer](https://github.com/DerPanzerFaust/HeatedHammers/blob/main/Images/KevinContributionImages/GameTimer%20Visual%20Sheet.png)</li>
+      <li>[[https://github.com/DerPanzerFaust/HeatedHammers/raw/main/Images/KevinContributionImages/GameTimer%20Visual%20Sheet.png|alt=GameTimer]]</li>
     </ul>
 * **Throwing:** 
  <ul>
       <li>This feature was created to enforce the team work aspect of our game</li>
-      <li>![Throwing](https://github.com/DerPanzerFaust/HeatedHammers/blob/main/Images/KevinContributionImages/flowchart%20throw.png)</li>
+      <li>[[https://github.com/DerPanzerFaust/HeatedHammers/raw/main/Images/KevinContributionImages/flowchart%20throw.png|alt=Throwing]]</li>
     </ul>
 
 
