@@ -1,4 +1,4 @@
-* **Commits:** When commiting to a feature/bugfix/setup/implement branch, give the commit a short, but clear title on what has been done on that branch like in the example below. The description needs to contain a more detailed explanation of what has been done on that branch. To indicate what has been done with the files on a branch you write down what files have been: Changed, Added, Removed, Fixed. Like in the example down below.
+* **Commits:** When commiting to a feature/bugfix/setup/implement branch, give the commit a short, but clear title on what has been done on that branch like in the example below. The description needs to contain a more detailed explanation of what has been done on that branch. To indicate what has been done with the files on a branch you write down what files have been: Changed, Added, Removed. Like in the example down below.
 For a model branch, the title needs to include ModelName+Version_Type_Date like in the example below. The description needs to contain who made it and then a what files have been included.
 
 * **Example Commit feature/bugfix/setup/implement/refactor branch:**
