@@ -324,7 +324,7 @@ For every feature/bugfix/model/setup we use a new scene. For the naming of the s
 <h2>👨🏻‍💻Social & Trello</h2>
 
 * Documents are mainly shared by any available program. Examples are Discord and MicrosoftTeams. Files used for inGame use(models, textures, etc) are shared by Pull Requests in GitHub to directly implement these files into the project. To read more about sharing on GitHub See <a href="https://github.com/DerPanzerFaust/VoorbeeldExamen/wiki/%F0%9F%8C%8AGitFlow" target="_blank">GitFlow</a>
-* For digital communicating we use the fastest program at that time. Examples are Discord, Microsoft Teams, Whatsapp
+* For digital communicating we use the fastest program at that time. Examples are Discord, Microsoft Teams, Whatsapp. Example: before arrival on the office we use Whatsapp. During work hours we use discord.
 * Here you can find our <a href="https://trello.com/w/koffievlekprod" target="_blank">Trello-Board</a> to see the progress and future features.  
 
 ***
